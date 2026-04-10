@@ -1,0 +1,7 @@
+C:\Users\UCN\source\repos\protecto\protecto\bin\Debug\protecto.exe.config
+C:\Users\UCN\source\repos\protecto\protecto\bin\Debug\protecto.exe
+C:\Users\UCN\source\repos\protecto\protecto\bin\Debug\protecto.pdb
+C:\Users\UCN\source\repos\protecto\protecto\obj\Debug\protecto.csproj.AssemblyReference.cache
+C:\Users\UCN\source\repos\protecto\protecto\obj\Debug\protecto.csproj.CoreCompileInputs.cache
+C:\Users\UCN\source\repos\protecto\protecto\obj\Debug\protecto.exe
+C:\Users\UCN\source\repos\protecto\protecto\obj\Debug\protecto.pdb
